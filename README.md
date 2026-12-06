@@ -59,6 +59,7 @@ Final models (one per seed): `results/dqn_25a_sw0.05_prop_s{0,1,2}_20261107_*/be
 |---|---|---|
 | Training (Fig. 3) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.05 --steps 500000 --seed 0` | `dqn_25a_sw0.05_prop_s*_20261107_*` |
 | Clean simulator (Table V, Figs. 5–6) | `python eval_v2.py` | `eval_v2_20261118_1524` |
+| Tilt-only recovery rule (Fig. 7b) | `python eval_v2.py --tests kick --rate-band 100000` | `eval_v2_tiltonly` |
 | Example kick and push (Fig. 4) | `python kick_compare.py` and `python kick_compare.py --disturbance sustained --frac 0.5` | `kick_compare_*` |
 | Heavier drone (Table VI) | `python eval_v2.py --mass-scale 1.2` | `eval_v2_20261118_1538` |
 | Slower motor (Table VI) | `python eval_v2.py --motor-delay-ms 20` | `eval_v2_20261118_1532` |
