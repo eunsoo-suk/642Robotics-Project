@@ -1,0 +1,37 @@
+# Exact package versions used for every result in the final report.
+# Tested with Python 3.12.10 on Windows 11 (x64).
+#
+# Install (from the repository root):
+#   python -m venv .venv-sim
+#   .\.venv-sim\Scripts\Activate.ps1          (Linux/macOS: source .venv-sim/bin/activate)
+#   pip install -r requirements.txt
+#   pip install -e gym-pybullet-drones --no-deps
+#
+# "--no-deps" keeps these pinned versions. The simulator's own pyproject asks for numpy>=2.5,
+# but all reported results were produced with numpy 2.4.6, as pinned below.
+
+# --- simulation, training and evaluation ---
+numpy==2.4.6
+scipy==1.18.1
+torch==2.14.1
+gymnasium==1.4.0
+stable-baselines3==2.9.0
+pybullet==3.2.7
+transforms3d==0.4.2
+control==0.10.2
+pillow==12.3.0
+matplotlib==3.11.2
+cloudpickle==3.1.2
+
+# --- figure scripts (make_figures.py, schematics.py, export_traces.py) ---
+pandas==3.0.5
+
+# --- real Crazyflie 2.1 (read_gains.py, hw_*.py) ---
+cflib==0.1.34
+pyusb==1.3.1
+libusb-package==1.0.30.0
+
+# --- optional ---
+tensorboard==2.21.0            # training curves during train_dqn.py
+imageio==2.38.1                # kick_compare.py video
+imageio-ffmpeg==0.8.1          # kick_compare.py video
