@@ -55,22 +55,23 @@ flight logs and every result used in the report are already in `sim/results/`.
 
 Final models (one per seed): `results/dqn_25a_sw0.05_prop_s{0,1,2}_20261107_*/best_model.zip`
 
-| Report item | Command | Saved result in `results/` |
+| Report item | Command | Saved result (in `sim/`) |
 |---|---|---|
-| Training (Fig. 3) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.05 --steps 500000 --seed 0` | `dqn_25a_sw0.05_prop_s*_20261107_*` |
-| Clean simulator (Table V, Figs. 5–6) | `python eval_v2.py` | `eval_v2_20261118_1524` |
-| Tilt-only recovery rule (Fig. 7b) | `python eval_v2.py --tests kick --rate-band 100000` | `eval_v2_tiltonly` |
-| Example kick and push (Fig. 4) | `python kick_compare.py` and `python kick_compare.py --disturbance sustained --frac 0.5` | `kick_compare_*` |
-| Heavier drone (Table VI) | `python eval_v2.py --mass-scale 1.2` | `eval_v2_20261118_1538` |
-| Slower motor (Table VI) | `python eval_v2.py --motor-delay-ms 20` | `eval_v2_20261118_1532` |
-| Real flight (Fig. 8) | flight log | `hw_step4_20261109_031721.csv` |
-| Simulator tuning (Tables III, VII, Fig. 9) | `python sysid_from_logs.py --delays 0,5,10 --taus 0,10 --noises 10,20 --dists 0.03,0.05,0.07 --limits 1.0,0.8,0.7 --mismatches 0.05,0.15,0.25 --dist-taus 0.05,0.1,0.3 --val-sec 20` | `sysid_20261118_1607` |
-| Healthy battery (Fig. 10) | `python eval_v2.py --motor-delay-ms 10 --gyro-noise 10 --dist-torque 0.07 --dist-tau 0.05 --motor-mismatch 0.1` | `eval_v2_20261118_1819` |
-| Weak battery (Fig. 10b) | `python eval_v2.py --real-like` | `eval_v2_20261118_1804` |
-| Retrain 1 (Fig. 11) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.1 --motor-delay-ms 0,20 --motor-tau-ms 0,30 --cmd-delay-ms 0,30 --gyro-noise 0,30 --att-noise 0,1 --steps 500000 --seed 0` | `dqn_25a_sw0.1_prop_dr_s*_20261118_*` |
-| Retrain 2 (Fig. 11) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.05 --motor-delay-ms 0,15 --motor-tau-ms 0,10 --cmd-delay-ms 0,20 --gyro-noise 5,25 --att-noise 0,0.5 --att-bias 1 --motor-mismatch 0,0.25 --thrust-limit 0.65,1.0 --dist-torque 0,0.09 --dist-tau 0.05 --obs-history 2 --tilt-integral --w-cmd 0.02 --w-precise 0.05 --tag cal --steps 800000 --seed 0` | `dqn_25a_sw0.05_prop_dr_cal_s*_20261118_*` |
-| Retrain 2 evaluation (Fig. 11) | `python eval_v2.py --models <3 retrain-2 best_model.zip>`, and again with `--real-like` | `eval_v2_20261118_1758`, `eval_v2_20261118_1808` |
-| Figures (no simulation) | `python make_figures.py` | `figures/` |
+| Training (Fig. 3) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.05 --steps 500000 --seed 0` | `results/dqn_25a_sw0.05_prop_s*_20261107_*` |
+| Clean simulator (Table V, Figs. 5–6) | `python eval_v2.py` | `results/eval_v2_20261118_1524` |
+| Tilt-only recovery rule (Fig. 7b) | `python eval_v2.py --tests kick --rate-band 100000` | `results/eval_v2_tiltonly` |
+| Side-by-side kick and push video | `python kick_compare.py` and `python kick_compare.py --disturbance sustained --frac 0.5` | `results/kick_compare_*` |
+| Heavier drone (Table VI) | `python eval_v2.py --mass-scale 1.2` | `results/eval_v2_20261118_1538` |
+| Slower motor (Table VI) | `python eval_v2.py --motor-delay-ms 20` | `results/eval_v2_20261118_1532` |
+| Real flight (Fig. 8) | flight log | `results/hw_step4_20261109_031721.csv` |
+| Simulator tuning (Tables III, VII, Fig. 9) | `python sysid_from_logs.py --delays 0,5,10 --taus 0,10 --noises 10,20 --dists 0.03,0.05,0.07 --limits 1.0,0.8,0.7 --mismatches 0.05,0.15,0.25 --dist-taus 0.05,0.1,0.3 --val-sec 20` | `results/sysid_20261118_1607` |
+| Healthy battery (Fig. 10) | `python eval_v2.py --motor-delay-ms 10 --gyro-noise 10 --dist-torque 0.07 --dist-tau 0.05 --motor-mismatch 0.1` | `results/eval_v2_20261118_1819` |
+| Weak battery (Fig. 10b) | `python eval_v2.py --real-like` | `results/eval_v2_20261118_1804` |
+| Retrain 1 (Fig. 11) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.1 --motor-delay-ms 0,20 --motor-tau-ms 0,30 --cmd-delay-ms 0,30 --gyro-noise 0,30 --att-noise 0,1 --steps 500000 --seed 0` | `results/dqn_25a_sw0.1_prop_dr_s*_20261118_*` |
+| Retrain 2 (Fig. 11) | `python train_dqn.py --levels=-90,-30,0,30,90 --switch-mode prop --w-switch 0.05 --motor-delay-ms 0,15 --motor-tau-ms 0,10 --cmd-delay-ms 0,20 --gyro-noise 5,25 --att-noise 0,0.5 --att-bias 1 --motor-mismatch 0,0.25 --thrust-limit 0.65,1.0 --dist-torque 0,0.09 --dist-tau 0.05 --obs-history 2 --tilt-integral --w-cmd 0.02 --w-precise 0.05 --tag cal --steps 800000 --seed 0` | `results/dqn_25a_sw0.05_prop_dr_cal_s*_20261118_*` |
+| Retrain 2 evaluation (Fig. 11) | `python eval_v2.py --models <3 retrain-2 best_model.zip>`, and again with `--real-like` | `results/eval_v2_20261118_1758`, `results/eval_v2_20261118_1808` |
+| Data behind Figs. 3, 4, 7a and 9 | in `report_figures/`: `python export_example_traces.py` and `python export_extra_data.py` | `report_figures/data/` |
+| All report figures (Figs. 2–11, no simulation) | in `report_figures/`: `python report_figs.py` | `report_figures/out/` |
 
 Notes: `--levels` needs the `=` sign because the value starts with a minus. One evaluation takes
 3–10 minutes on a laptop CPU; one training run takes 1–2 hours. All runs are deterministic for a
@@ -104,7 +105,8 @@ sim/
   eval_v2.py               DQN vs PID evaluation
   sysid_from_logs.py       tunes the simulator to the flight log
   kick_compare.py          one kick or push, DQN vs PID, with video
-  make_figures.py          figures from saved results
+  make_figures.py          earlier figure script (presentation)
+  report_figures/          scripts, data and output for every figure in the report (Fig. 1 source: .pptx)
   read_gains.py, hw_step1-4_*.py   real-drone scripts
   results/                 trained models, evaluation results, flight logs
 gym-pybullet-drones/       simulator (utiasDSL/gym-pybullet-drones v2.2.0, commit 7ebad1e, unmodified)

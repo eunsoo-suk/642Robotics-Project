@@ -1,0 +1,252 @@
+[
+ {
+  "sim": 0,
+  "seed": 0,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 5.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 0,
+  "seed": 1,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 5.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 0,
+  "seed": 2,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 5.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 0,
+  "seed": 3,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 5.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 0,
+  "seed": 4,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 5.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 1,
+  "seed": 0,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.25
+ },
+ {
+  "sim": 1,
+  "seed": 1,
+  "flipped": 1,
+  "seconds": 1.68,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.25
+ },
+ {
+  "sim": 1,
+  "seed": 2,
+  "flipped": 1,
+  "seconds": 1.42,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.25
+ },
+ {
+  "sim": 1,
+  "seed": 3,
+  "flipped": 1,
+  "seconds": 1.72,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.25
+ },
+ {
+  "sim": 1,
+  "seed": 4,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.25
+ },
+ {
+  "sim": 2,
+  "seed": 0,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 2,
+  "seed": 1,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 2,
+  "seed": 2,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 2,
+  "seed": 3,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 2,
+  "seed": 4,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.05
+ },
+ {
+  "sim": 3,
+  "seed": 0,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 3,
+  "seed": 1,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 3,
+  "seed": 2,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 3,
+  "seed": 3,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 3,
+  "seed": 4,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 20.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 4,
+  "seed": 0,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 4,
+  "seed": 1,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 4,
+  "seed": 2,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 4,
+  "seed": 3,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ },
+ {
+  "sim": 4,
+  "seed": 4,
+  "flipped": 0,
+  "seconds": 20.0,
+  "motor_delay_ms": 10.0,
+  "gyro_noise_dps": 10.0,
+  "thrust_limit": 0.7,
+  "motor_mismatch": 0.15
+ }
+]
